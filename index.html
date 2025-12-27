@@ -17,6 +17,13 @@
                 <img src="assets/img/logo.png" alt="logo">
                 <button>Products</button>
             </div>
+            
+            <div class="wrapper">
+            <div class="input-data">
+                <input type="text" required>
+                <label>Name</label>
+            </div>
+            </div>
 
             <div class="head-right">
                 <p><a href="#">About</a></p>
@@ -131,57 +138,35 @@
             </section>
             </div>
         </section>
+        <section id="contact">
+            <div class="container" data-aos="fade-up">
+                <div class="contactform">
+                <div style="text-align:center">
+                    <div class="section-title">
+                    <h2><br/>Get In Touch</h2>
+                    </div>
+                    <p>Feel Free To Reach Out To Me Through This Form! </p>
+                </div>
+                <div class="row">
+                    <div class="column">
+                    <form name="myform" action="https://formspree.io/f/xr123gjbqpq" id="my-form" method="POST" novalidate>
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="first name" name="firstname" placeholder="Your First Name.." required>
+                        <label for="lastname">Last Name</label>
+                        <input type="text" id="lastname" name="lastname" placeholder="Your Last Name.." required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email.." required>
+                        <label for="subject">Subject</label>
+                        <textarea id="subject" name="subject" placeholder="Lets Collaborate.." style="height:170px" required></textarea>
+                        <input type="submit" value="Submit">
+                    </form>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
     </div>
 
-    <!--
-Source - https://stackoverflow.com/q
-Posted by user17458330
-Retrieved 2025-12-10, License - CC BY-SA 4.0
--->
-
-        <section id="contact">
-        <div class="container" data-aos="fade-up">
-            <div class="contactform">
-            <div style="text-align:center">
-                <div class="section-title">
-                <h2><br/>Get In Touch</h2>
-                </div>
-                <p>Feel Free To Reach Out To Me Through This Form! </p>
-            </div>
-            <div class="row">
-                <div class="column">
-                <form name="myform" action="https://formspree.io/f/xr123gjbqpq" id="my-form" method="POST" novalidate>
-                    <label for="firstname">First Name</label>
-                    <input type="text" id="first name" name="firstname" placeholder="Your First Name.." required>
-                    <label for="lastname">Last Name</label>
-                    <input type="text" id="lastname" name="lastname" placeholder="Your Last Name.." required>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" placeholder="Your Email.." required>
-                    <label for="subject">Subject</label>
-                    <textarea id="subject" name="subject" placeholder="Lets Collaborate.." style="height:170px" required></textarea>
-                    <input type="submit" value="Submit">
-                </form>
-                </div>
-            </div>
-            </div>
-        </div>
-        </section>
-
-
-    <!--
-Source - https://stackoverflow.com/a
-Posted by Appolinaris
-Retrieved 2025-12-10, License - CC BY-SA 4.0
--->
-
-
-
-<div class="wrapper">
-  <div class="input-data">
-    <input type="text" required>
-    <label>Name</label>
-  </div>
-</div>
-        <script src="app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
