@@ -11,6 +11,7 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body> 
+    <div class="cursor-follower"></div>
     <div class="container">
         <header>
             <div class="head-left">
@@ -44,21 +45,6 @@
             </div>
         </section>
 
-              <section id ="intro" class="intro-section autoBlur">
-            <p>
-                Welcome to my Profile! I am currently a 4th Year DLSU Student taking Applied Financial Economics and Business Management with a passion for building user-friendly and efficient websites. I have more than 4 years of experience in multiple data analytics tools, programming skills, and research capabilities.
-            <p>
-                In my spare time, I also enjoy other hobbies like video editing, graphic design, system automations, and e-sports. Allow me to introduce myself below:
-            <div class="video-container">
-                <video controls poster="thumbnail.jpg">
-                    <source src="self_introduction_video.mp4" type="video/mp4">
-                    <source src="self_introduction_video.webm" type="video/webm">
-                    Your browser does not support the video tag.
-                </video>
-                <p><small>A brief self-introduction video.</small></p>
-            </div>
-        </section>
-
         <section id="about" class="about-section autoTakeFull">
             <p>Hi! I'm Justinn Lander Ng</p>
             <div class="autoBlur">
@@ -70,6 +56,73 @@
             </div>
             <h4>burhhh</h4>
             <h5>bruh bruh bruh</h5>
+        </section>
+
+        <section id="intro" class="intro-self-wrapper">
+            <div class="intro-self-header-title">
+                <h2>Quick Introduction</h2>
+            </div>
+            
+            <div class="intro-self-layout">
+                <!-- Video Box -->
+                <div class="intro-self-video-container">
+                    <video src="assets/videos/CodingVid.mp4" autoplay loop muted playsinline class="intro-self-video-element"></video>
+                    <div class="intro-self-video-label">SELF INTRO</div>
+                </div>
+                
+                <!-- ID Card -->
+                <div class="intro-self-card">
+                    <!-- ID Card Header -->
+                    <div class="intro-self-card-header">
+                        <div class="intro-self-card-logo">PROFILE</div>
+                        <div class="intro-self-card-id">ID: 001</div>
+                    </div>
+                    
+                    <!-- ID Card Content -->
+                    <div class="intro-self-card-body">
+                        <!-- Profile Image Section -->
+                        <div class="intro-self-image-container">
+                            <img src="assets/img/about.webp" alt="profile-photo" class="intro-self-image">
+                            <div class="intro-self-status-badge">ACTIVE</div>
+                        </div>
+                        
+                        <!-- Personal Info Section -->
+                        <div class="intro-self-details">
+                            <div class="intro-self-field">
+                                <span class="intro-self-field-label">NAME</span>
+                                <span class="intro-self-field-value">Justinn Lander Ng</span>
+                            </div>
+                            
+                            <div class="intro-self-field">
+                                <span class="intro-self-field-label">POSITION</span>
+                                <span class="intro-self-field-value">Developer & Creator</span>
+                            </div>
+                            
+                            <div class="intro-self-field">
+                                <span class="intro-self-field-label">SPECIALTY</span>
+                                <span class="intro-self-field-value">Web Development, Design</span>
+                            </div>
+                            
+                            <div class="intro-self-field">
+                                <span class="intro-self-field-label">STATUS</span>
+                                <span class="intro-self-field-value intro-self-available">Available</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- ID Card Footer -->
+                    <div class="intro-self-card-footer">
+                        <div class="intro-self-barcode-section">
+                            <div class="intro-self-barcode-item"></div>
+                            <div class="intro-self-barcode-item"></div>
+                            <div class="intro-self-barcode-item intro-self-barcode-short"></div>
+                            <div class="intro-self-barcode-item"></div>
+                            <span class="intro-self-barcode-code">JLN-2026-001</span>
+                        </div>
+                        <div class="intro-self-verified-stamp">VERIFIED</div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="experiences" class="info-section">
@@ -123,7 +176,7 @@
                 </div>
             </div>
         </section>
-        <section class="extra-section">
+        <section class="action-section">
             <p>Contact Me Now</p>
             <div class="autoBlur">
                 <h1>Let US Work Together</h1>
@@ -133,42 +186,15 @@
             <img class="img2" src="assets/img/extra-img2.webp" alt="extra-img">
             <img class="img3" src="assets/img/extra-img3.webp" alt="extra-img">
         </section>
-        <section id="contact">
-            <div class="container" data-aos="fade-up">
-                <div class="contactform">
-                <div style="text-align:center">
-                    <div class="section-title">
-                    <h2><br/>Get In Touch</h2>
-                    </div>
-                    <p>Feel Free To Reach Out To Me Through This Form!</p>
-                </div>
-                <div class="row">
-                    <div class="column">
-                    <form name="myform" action="https://formspree.io/f/xr123gjbqpq" id="my-form" method="POST" novalidate>
-                        <label for="firstname">First Name</label>
-                        <input type="text" id="first name" name="firstname" placeholder="Your First Name.." required>
-                        <label for="lastname">Last Name</label>
-                        <input type="text" id="lastname" name="lastname" placeholder="Your Last Name.." required>
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" placeholder="Your Email.." required>
-                        <label for="subject">Subject</label>
-                        <textarea id="subject" name="subject" placeholder="Lets Collaborate.." style="height:170px" required></textarea>
-                        <input type="submit" value="Submit">
-                    </form>
-                    </div>
-                </div>
-                </div>
-            </div>
-        </section>
         <section class="footer">
-                <p>This was updated January 2026</p>
-                <h1>WEB SELF PROFILE AND PORTFOLIO</h1>
-                <p>© 2026 Justinn Lander Ng. All Rights Reserved.</p>
-                <ul>
-                    <li><a href="#"><i class='bx bxl-github'>1</i></a></li>
-                    <li><a href="#"><i class='bx bxl-linkedin'>2</i></a></li>
-                    <li><a href="#"><i class='bx bxl-facebook'>3</i></a></li>
-                </ul>
+            <p>This was updated January 2026</p>
+            <h1>WEB SELF PROFILE AND PORTFOLIO</h1>
+            <p>© 2026 Justinn Lander Ng. All Rights Reserved.</p>
+            <ul>
+                <li><a href="#"><i class='bx bxl-github'>1</i></a></li>
+                <li><a href="#"><i class='bx bxl-linkedin'>2</i></a></li>
+                <li><a href="#"><i class='bx bxl-facebook'>3</i></a></li>
+            </ul>
         </section>
     </div>
     <script src="app.js"></script>
