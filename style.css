@@ -1901,3 +1901,40 @@ select.form-control {
    margin-left: 0;
  }
 }
+
+/* Image section */
+        .image-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .experience-image {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        .experience-image:hover {
+            transform: scale(1.02);
+        }
+        /* Discussion section */
+        .discussion {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1em;
+        }
+        .discussion p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .discussion em {
+            color: #feedeb;
+            font-style: italic;
+        }
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .container { margin: 20px; padding: 15px; }
+            .discussion { font-size: 1em; }
+        }
