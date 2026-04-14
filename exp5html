@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Monsterrat:wght@900&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body> 
+    <div class="cursor-follower"></div>
+    <div class="container">
+        <header>
+            <div class="head-left">
+                <img src="assets/img/logo.png" alt="logo">
+                <button><a href="https://aimartificial.netlify.app/">Personal Services</a></button>
+            </div>
+
+            <div class="head-right">
+                <p><a href="index.html">Return</a></p>
+            </div>
+        </header>
+
+        <section class="image-section">
+            <!-- Replace src with your image URL or path -->
+            <img src="assets/img/PROJECM.png" alt="PROJECM" class="experience-image">
+        </section>
+        
+        <section class="discussion">
+            <p>Project M and the school's final project consists of accomplishing a group internship after planning a detailed project to assist in the company's chosen endevours. This consisted of the recognition of my work in the field of data analytics and media management.</p>
+            <p><em>Coming Soon 2026-2027</em>.</p>
+        </section>
+
+        <section class="footer">
+            <p>This was updated January 2026</p>
+            <h1>WEB SELF PROFILE AND PORTFOLIO</h1>
+            <p>© 2026 Justinn Lander Ng. All Rights Reserved.</p>
+            <ul>
+                <li><a href="https://github.com/Onganne/Ng_PersonalPortfolio"><i class='bx bxl-github'>1</i></a></li>
+                <li><a href="https://www.linkedin.com/in/justinn-lander-ng-28b929341/"><i class='bx bxl-linkedin'>2</i></a></li>
+                <li><a href="https://www.facebook.com/lander.ng.54"><i class='bx bxl-facebook'>3</i></a></li>
+            </ul>
+            <p>Privacy Policy</p>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
