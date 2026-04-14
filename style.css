@@ -319,42 +319,41 @@ header{
   grid-column: span 2;
 }
 
-.action-section{
-  position: relative;
-  width: 100%;
-  height: 100%;
-  margin-top: 100px;
-  margin-bottom: 100px;
+.action-section {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  flex-wrap: wrap;       /* allows images to wrap to new lines */
+  gap: 20px;             /* consistent spacing between images */
+  justify-content: center; /* centers them horizontally */
+  align-items: center;     /* aligns them vertically */
+  padding: 20px;           /* space around the whole section */
 }
 
-.action-section .img1{
-  position: absolute;
-  top: 10%;
-  right: 20px;
+.action-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Keep your clip-paths but remove absolute positioning */
+.action-section .img1 {
   height: 400px;
   clip-path: polygon(32% 0, 94% 0, 74% 100%, 0% 100%);
 }
 
-.action-section .img2{
-  position: absolute;
-  left: 50px;
-  top: 10px;
+.action-section .img2 {
   height: 200px;
-  clip-path: polygon(35% 6%, 75% 0%, 100% 50%, 75% 100%, 36% 95%, 8% 49%);
+  clip-path: polygon(20% 0%, 56% 19%, 100% 7%, 100% 80%, 80% 100%, 36% 96%, 0% 80%, 0 26%);
 }
 
-.action-section .img3{
-  position: absolute;
-  left: 5%;
-  top: 10px;
-  right: 250px;
+.action-section .img3 {
   height: 250px;
-  bottom: 5%;
-  clip-path: polygon(52% 5%, 100% 38%, 82% 100%, 34% 93%, 0% 38%);
+  clip-path: polygon(99% 5%, 100% 38%, 82% 100%, 34% 93%, 0% 38%);
 }
+
+.action-section .img4 {
+  height: 250px;
+  clip-path: polygon(50% 5%, 100% 38%, 82% 100%, 34% 93%, 0% 38%);
+}
+
 
 .action-section p{
   margin-top: 100px;
